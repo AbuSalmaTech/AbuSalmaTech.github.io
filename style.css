@@ -1,0 +1,33 @@
+body {
+    font-family: Arial,sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #f3f6f6;
+
+}
+header {
+    background-color: #0f2a33;
+    color: white;
+    text-align: center;
+    padding:30px;
+}
+
+nav a {
+
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+section{
+    background-color:white;
+    padding: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+    border-radius: 8px;
+
+}
+
+section a {
+    color: #0b6e78;
+}
